@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Dahican Bakehouse & Café</title>
+<meta name="description" content="Bread, coffee and milk tea near Dahican Beach in Mati City, Davao Oriental. See our menu, hours and location.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<header class="site-header"><div class="container">
+<a class="logo" href="index.html">Dahican Bakehouse & Café</a>
+<button type="button" class="btn btn--ghost nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="pages/about.html">About</a></li><li><a href="pages/offerings.html">Menu</a></li><li><a href="pages/gallery.html">Gallery</a></li><li><a href="pages/contact.html">Contact</a></li><li><a href="pages/events.html">Events</a></li></ul></nav>
+<button
+    type="button"
+    class="btn btn--ghost theme-toggle"
+    aria-label="Switch color theme"
+    aria-pressed="false">
+    🌙 Dark mode
+</button>
+</div></header>
+<main id="main" class="container home">
+<section class="home__hero"><img class="hero-img" src="images/hero-480.jpg" srcset="images/hero-480.jpg 480w, images/hero-960.jpg 960w" sizes="(min-width: 70rem) 70rem, 100vw" width="960" height="540" alt="Rustic loaf of bread with slices beside a bottle of olive oil">
+<h1>Fresh Bread at dawn, milk tea until evening</h1>
+<p>A family bakery and café a short ride from Dahican Beach in Mati City. We bake before sunrise and brew all day.</p>
+<p><span class="badge" data-open-badge>Closed</span> <a class="btn" href="pages/offerings.html">See the menu</a></p></section>
+<section class="home__intro"><h2>What you can do here</h2>
+<div class="media"><div class="media__text"><p>Pick up warm bread on your way to the beach, work on your laptop with a cup of local coffee, or order milk tea for the whole barkada.</p><p>Not sure what to get? Start with the pandesal and a cup of brewed coffee.</p></div>
+<div class="media__img"><img src="images/breakfast.jpg" alt="Pandesal rolls on brown paper beside a cup of coffee" width="600" height="450" loading="lazy"></div></div></section>
+<section class="home__highlights"><h2>Customer favorites</h2><div class="cards"><article class="card"><img src="images/item-pastry.jpg" alt="Pandesal rolls in a basket" width="320" height="240" loading="lazy"><div class="card__body"><h3>Classic Pandesal</h3><p>Soft, warm and baked at 6 am every morning.</p></div></article><article class="card"><img src="images/item-coffee.jpg" alt="Cup of steaming black coffee with coffee beans" width="320" height="240" loading="lazy"><div class="card__body"><h3>Brewed Coffee</h3><p>Locally roasted and served hot all day.</p></div></article><article class="card"><img src="images/item-tea.jpg" alt="Milk tea with tapioca pearls in a clear cup" width="320" height="240" loading="lazy"><div class="card__body"><h3>Classic Milk Tea</h3><p>Cold, creamy and made to order with your sugar level.</p></div></article></div></section>
+<section class="home__location"><h2>Find us</h2><p>Dahican Road, Mati City, Davao Oriental.<br>Mon to Sat 6 am to 7 pm, Sunday 7 am to 5 pm.</p><p id="weather" class="state" role="status">Loading the weather…</p></section>
+</main>
+<footer class="site-footer"><div class="container footer-cols">
+<div class="footer-col"><h2>Hours</h2><p><span class="badge" data-open-badge>Closed</span></p><p>Mon to Sat: 6 am to 7 pm<br>Sunday: 7 am to 5 pm</p></div>
+<div class="footer-col"><h2>Contact</h2><p>Dahican Road, Mati City, Davao Oriental<br>0917 555 0142<br>hello@dahicanbakehouse.example</p></div>
+<div class="footer-col"><h2>Links</h2><ul><li><a href="pages/offerings.html">Menu</a></li><li><a href="pages/contact.html">Send an inquiry</a></li><li><a href="pages/events.html">Events and FAQ</a></li></ul></div>
+</div></footer>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
