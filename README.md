@@ -22,18 +22,12 @@ Discover upcoming events and activities.
 
 Find contact information and send inquiries through the contact page.
 
-Technologies Used
-
+Technologies Used:
 HTML
-
 CSS
-
 JavaScript
-
 JSON
-
 Git and GitHub
-
 GitHub Pages
 
 Project Members
